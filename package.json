@@ -1,0 +1,23 @@
+{
+  "name": "harmony-heal",
+  "version": "2.0.0",
+  "description": "Advanced Mood-Based Music App - React + MongoDB + Audio Player",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "frontend:dev": "cd frontend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "mongoose": "^8.6.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "author": "Harmony Heal Team",
+  "license": "MIT"
+}
